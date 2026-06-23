@@ -1,0 +1,50 @@
+#spring.datasource.url= jdbc:mysql://localhost:3306/luxasia
+#spring.datasource.username=zed
+#spring.datasource.password=zedlabs123
+
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+
+# H2 Console
+spring.h2.console.enabled=true
+spring.h2.console.path=/h2-console
+spring.h2.console.settings.trace=false
+
+# Datasource H2
+##spring.datasource.url=jdbc:h2:mem:testdb;DB_CLOSE_ON_EXIT=TRUE
+#spring.datasource.driverClassName=org.h2.Driver
+#spring.datasource.username=sa
+#spring.datasource.password=
+#spring.jpa.database-platform=org.hibernate.dialect.H2Dialect
+
+#spring.datasource.url=jdbc:h2:tcp://localhost:9092//Users/varra/testdb
+#spring.datasource.url=jdbc:h2:tcp://localhost:9092/./testdb;IFEXISTS=FALSE
+
+spring.datasource.url=jdbc:postgresql://localhost:5432/lux_asia_warranty
+spring.datasource.username=postgres
+spring.datasource.password=root
+spring.datasource.driver-class-name=org.postgresql.Driver
+
+spring.jpa.database-platform=org.hibernate.dialect.PostgreSQLDialect
+
+
+
+
+#spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.MySQL5InnoDBDialect
+
+server.port=9090
+
+emailFrom=support@smactechlabs.com
+sendGridApi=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
+
+#status
+active=Active
+inActive=InActive
+
+#Warranty status
+closed=Closed
+
+#Role
+admin=Admin
+superAdmin=SuperAdmin
+
